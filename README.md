@@ -7,11 +7,11 @@
   },
   "email": "yanzhenhuangwork@gmail.com",
   "edu": {
-    "high school": "No.1 Middle School of Zhongshan",
-    "undergraduate": "University of Macau",
-    "postgraduate": "The Hong Kong University of Science and Technology"
+    "postgraduate": "HKUST",
+    "undergraduate": "University of Macau (UM)",
+    "high school": "No.1 Middle School of Zhongshan"
   },
-  "learning": ["Java & SpringBoot", "ML & Deep Learning", "Clang", "Cloud Computing"],
+  "learning": ["Security Engineering", "Golang", "Java & SpringBoot", "ML & Deep Learning"],
   "games": ["Valorant", "CS2", "Minecraft"],
   "friends": ["@phoiex", "@AlexChen539", "@dc-hector", "@LouiseLrx844015", "@SpinningMai"],
 }
